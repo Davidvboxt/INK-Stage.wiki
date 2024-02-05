@@ -2,7 +2,14 @@
 
 ### Maandag
 
+* Projectboard maken
+* Weekplanning maken
+* Repo clonen & forken 
+* Wiki opzetten
+* Lighthouse test doen
+
 ### Dinsdag
+
 
 ### Woensdag 
 
