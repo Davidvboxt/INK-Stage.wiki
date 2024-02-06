@@ -72,6 +72,9 @@ De header van de Become sponsor pagina is niet responsive. De header ligt te vee
 
 <img width="483" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/a46bd424-2be8-4239-b347-5e89f9e9a42a">
 
+### 6. Become sponsor main info
 
+In de become sponsor pagina heb je een verzicht van informatie in de body. Dit is alleen niet responsive. De tekst in de boxes steekt uit en de buttons bewegen niet goed zodra je het beeld kleiner maakt. Ook is de overzicht te dicht bij de footer en raakt het elkaar bijna aan.
 
+<img width="462" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/ea699c70-69ec-4fa1-99dd-db316d5cb145">
 
