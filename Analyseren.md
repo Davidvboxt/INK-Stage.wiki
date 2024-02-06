@@ -36,7 +36,7 @@ Om de website live te zetten heb ik netlify gebruikt. Om de api keys werkend te 
 
 Om de puntjes op de i te zetten check ik of de website bugs heeft en responsive is. Ik ging elke pagina langs en kwam aantal dingen tegen:
 
-1. De carousel
+### 1. De carousel
 
 Ik zie dat ze een overzicht hebben nieuws berichten, alleen is dit niet gebruiksvriendelijk met de default scrollbar die er onder ligt. De teamleden van INK hebben hierdoor al een taak open laten staan in het projectboard om hiervan een carousel van te maken. Ook zie ik dat de tekst in de nieuwsbericht niet perfect in de box valt. 
 
