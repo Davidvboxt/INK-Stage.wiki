@@ -44,7 +44,7 @@ Ik zie dat ze een overzicht hebben nieuws berichten, alleen is dit niet gebruiks
 
 ### 2. Achieving overview
 
-In de overzicht van alles wat ze tot nu toe hebben bereikt is ook niet responsive genoeg. De tekst steekt nog uit de boxes. 
+In de overzicht van alles wat ze tot nu toe hebben bereikt is ook niet responsive genoeg. De tekst steekt nog uit de boxes. Omdat de tekst gebruik maakt van position absolute is het makkelijker voor mij om dit aan te passen.
 
 <img width="361" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/92941203-1033-4f46-86bf-fa4c6146419e">
 
