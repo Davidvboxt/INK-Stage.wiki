@@ -1,7 +1,7 @@
 ## Week 1
 
 ### Maandag
-
+>5-2
 * Projectboard maken
 
 Link: https://github.com/users/Davidvboxt/projects/6
@@ -17,12 +17,12 @@ Link: https://github.com/Davidvboxt/INK-Stage/wiki/Weekplanning
 Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen
 
 ### Dinsdag
-
+>6-2
 * INK website analyseren op bugs
 * INK website analyseren of het responsive is
 * Analyseer face documenteren
 
-Link:https://github.com/Davidvboxt/INK-Stage/wiki/Analyseren
+Link: https://github.com/Davidvboxt/INK-Stage/wiki/Analyseren
 
 * Alle aandachtspunten van de lighthouse test verbeteren
 
