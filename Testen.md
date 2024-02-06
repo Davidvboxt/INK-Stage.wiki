@@ -148,19 +148,21 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [] Make sure all animation obeys the prefers-reduced-motion media query.
 
-Color contrast
-- []
+### Color contrast
 
-- []
+- [] Check the contrast for all normal-sized text.
 
-- []
+- [] Check the contrast for all large-sized text.
 
-- []
+- [] Check the contrast for all icons.
 
-- []
+- [] Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).
 
-- []
+- [] Check text that overlaps images or video.
 
+- [] Check custom ::selection colors.
+
+Mobile and touch
 - []
 
 - []
