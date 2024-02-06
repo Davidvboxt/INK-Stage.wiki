@@ -54,3 +54,10 @@ De headline in de about us page is ook nog niet responsive.
 
 <img width="353" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/78492e0e-302d-4397-8334-626534992b57">
 
+### 4. Footer wit ruimte 
+
+Er is te veel open ruimte boven de footer als je het verkleint naar mobile form.
+
+<img width="356" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/33419e48-312c-4f56-b9d0-4c36f8750565">
+
+
