@@ -27,26 +27,33 @@ Link: https://github.com/Davidvboxt/INK-Stage/wiki/Analyseren
 * Alle aandachtspunten van de lighthouse test verbeteren
 
 ### Woensdag 
-
+>7-2
 * Carousel component bouwen op de homepage 
 
 Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52231368
 
 ### Donderdag
+>8-2
 
 ### Vrijdag
+>9-2
 
 ## Week 2
 
 ### Maandag
+>12-2
 
 ### Dinsdag
+>13-2
 
 ### Woensdag 
+>14-2
 
 ### Donderdag
+>15-2
 
 ### Vrijdag
+>16-2
 
 ## Week 3
 
