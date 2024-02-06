@@ -28,3 +28,6 @@ Door een weekplanning te maken krijg ik een overzicht van alles wat ik moet doen
 
 ### 5. Website live zetten
 
+Om de website live te zetten heb ik netlify gebruikt. Om de api keys werkend te maken heb ik environment variables toegevoegd aan de site.
+
+<img width="1029" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/1f90e598-50bb-4887-9b98-fc9b62ef0a3c">
