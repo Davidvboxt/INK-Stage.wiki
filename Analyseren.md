@@ -60,4 +60,11 @@ Er is te veel open ruimte boven de footer als je het verkleint naar mobile form.
 
 <img width="356" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/33419e48-312c-4f56-b9d0-4c36f8750565">
 
+### 5. Promise headline
+
+De headline in de promise page is ook nog niet responsive.
+
+<img width="424" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/7772aa59-2987-40a9-9f7b-61be9ccfe57b">
+
+
 
