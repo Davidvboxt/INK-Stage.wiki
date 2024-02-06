@@ -28,19 +28,39 @@ Link: https://github.com/Davidvboxt/INK-Stage/wiki/Analyseren
 
 ### Woensdag 
 >7-2
-* Carousel component bouwen op de homepage 
+A11Y project testen
 
-Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52231368
+Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#a11y-project-testen
 
 ### Donderdag
 >8-2
+A11Y project testen
 
+Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#a11y-project-testen
+
+
+### Vrijdag
+>9-2
+A11Y project testen
+
+Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#a11y-project-testen
+
+## Week 2
+
+### Maandag
+>12-2
 * Carousel component bouwen op de homepage 
 
 Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52231368
 
-### Vrijdag
->9-2
+### Dinsdag
+>13-2
+* Carousel component bouwen op de homepage 
+
+Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52231368
+
+### Woensdag 
+>14-2
 * Achieving overview responsive maken
 
 Link: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52367812
@@ -48,17 +68,6 @@ Link: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=5
 * About us headline responsive maken
 
 Link: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52367878
-
-## Week 2
-
-### Maandag
->12-2
-
-### Dinsdag
->13-2
-
-### Woensdag 
->14-2
 
 ### Donderdag
 >15-2
