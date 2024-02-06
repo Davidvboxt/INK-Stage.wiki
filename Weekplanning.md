@@ -41,7 +41,7 @@ Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#a11y-project-testen
 
 ### Vrijdag
 >9-2
-A11Y project testen
+* A11Y project testen
 
 Link: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#a11y-project-testen
 
