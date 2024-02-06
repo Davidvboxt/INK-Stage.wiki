@@ -48,5 +48,9 @@ In de overzicht van alles wat ze tot nu toe hebben bereikt is ook niet responsiv
 
 <img width="361" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/92941203-1033-4f46-86bf-fa4c6146419e">
 
+### 3. About us headline
 
+De headline in de about us page is ook nog niet responsive.
+
+<img width="353" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/78492e0e-302d-4397-8334-626534992b57">
 
