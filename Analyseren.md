@@ -42,4 +42,11 @@ Ik zie dat ze een overzicht hebben nieuws berichten, alleen is dit niet gebruiks
 
 <img width="774" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/33c8b0a9-471e-4284-b440-dccdc6597e81">
 
+### 2. Achieving overview
+
+In de overzicht van alles wat ze tot nu toe hebben bereikt is ook niet responsive genoeg. De tekst steekt nog uit de boxes. 
+
+<img width="361" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/92941203-1033-4f46-86bf-fa4c6146419e">
+
+
 
