@@ -88,89 +88,86 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 ### Tafels
 
-- [] Use the table element to describe tabular data.
+- [] Gebruik het tableelement om tabelgegevens te beschrijven.
 
-- [] Use the th element for table headers (with appropriate scope attributes).
+- [] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
 
-- [] Use the caption element to provide a title for the table.
+- [] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
 
 ### Forms
 
-- [] All inputs in a form are associated with a corresponding label element.
+- [] Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.
 
-- [] Use fieldset and legend elements where appropriate.
+- [] Gebruik fieldseten legendelementen waar nodig.
 
-- [] Inputs use autocomplete where appropriate.
+- [] Ingangen gebruiken autocompletewaar nodig.
 
-- [] Make sure that form input errors are displayed in list above the form after submission.
+- [] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
 
-- [] Associate input error messaging with the input it corresponds to.
+- [] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
 
-- [] Make sure that error, warning, and success states are not visually communicated by just color.
+- [] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
 
 ### Media
 
-- [] Make sure that media does not autoplay.
+- [] Zorg ervoor dat media niet automatisch worden afgespeeld.
 
-- [] Ensure that media controls use appropriate markup.
+- [] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
 
-- [] Check to see that all media can be paused.
+- [] Controleer of alle media kunnen worden gepauzeerd.
 
 ### Video
 
-- [] Confirm the presence of captions.
+- [] Bevestig de aanwezigheid van bijschriften.
 
-- [] Remove seizure triggers.
+- [] Verwijder epileptische triggers.
 
 ### Audio
 
-- [] Confirm that transcripts are available.
+- [] Bevestig dat transcripties beschikbaar zijn.
 
 ### Appearance
 
-- [] Check your content in specialized browsing modes.
+- [] Controleer uw inhoud in gespecialiseerde browsermodi.
 
-- [] Increase text size to 200%.
+- [] Vergroot de tekstgrootte naar 200%.
 
-- [] Double-check that good proximity between content is maintained.
+- [] Controleer nogmaals of de inhoud goed op elkaar aansluit.
  
-- [] Make sure color isn't the only way information is conveyed.
+- [] Zorg ervoor dat kleur niet de enige manier is waarop informatie wordt overgebracht.
 
-- [] Make sure instructions are not visual or audio-only.
+- [] Zorg ervoor dat instructies niet alleen visueel of alleen audio zijn.
 
-- [] Use a simple, straightforward, and consistent layout.
+- [] Gebruik een eenvoudige, duidelijke en consistente lay-out.
 
 ### Animation
 
-- [] Ensure animations are subtle and do not flash too much.
+- [] Zorg ervoor dat animaties subtiel zijn en niet te veel flitsen.
 
-- [] Provide a mechanism to pause background video.
+- [] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
 
-- [] Make sure all animation obeys the prefers-reduced-motion media query.
+- [] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
 
 ### Color contrast
 
-- [] Check the contrast for all normal-sized text.
+- [] Controleer het contrast voor alle tekst van normaal formaat.
 
-- [] Check the contrast for all large-sized text.
+- [] Controleer het contrast voor alle grote tekst.
 
-- [] Check the contrast for all icons.
+- [] Controleer het contrast voor alle pictogrammen.
 
-- [] Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).
+- [] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
 
-- [] Check text that overlaps images or video.
+- [] Controleer tekst die afbeeldingen of video overlapt.
 
-- [] Check custom ::selection colors.
+- [] Controleer aangepaste ::selectionkleuren.
 
-Mobile and touch
-- []
+### Mobile and touch
 
-- []
+- [] Controleer of de site in elke richting kan worden gedraaid.
 
-- []
+- [] Horizontaal scrollen verwijderen.
 
-- []
+- [] Zorg ervoor dat knop- en linkpictogrammen gemakkelijk kunnen worden geactiveerd.
 
-- []
-
-- []
+- [] Zorg voor voldoende ruimte tussen interactieve items om een ​​scrollgebied te creëren.
