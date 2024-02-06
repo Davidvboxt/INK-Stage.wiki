@@ -24,3 +24,5 @@ Door het project te forken heb ik ook het project kunnen clonen. Dit deed ik doo
 
 ### 4. Weekplanning maken 
 
+Door een weekplanning te maken krijg ik een overzicht van alles wat ik moet doen en weet ik hoelang ik de tijd ervoor moet besteden.
+
