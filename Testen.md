@@ -14,160 +14,160 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 ### Inhoud
 
-- [] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
+- [ ] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
 
-- [] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.
+- [ ] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.
 
-- [] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
+- [ ] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
 
 ### Globale code
 
-- [] Valideer uw HTML.
+- [ ] Valideer uw HTML.
 
-- [] Gebruik een langattribuut voor het htmlelement.
+- [ ] Gebruik een langattribuut voor het htmlelement.
 
-- [] Geef een unieke waarde op titlevoor elke pagina of weergave.
+- [ ] Geef een unieke waarde op titlevoor elke pagina of weergave.
 
-- [] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
+- [ ] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
 
-- [] Gebruik oriëntatiepuntelementen om belangrijke inhoudsregio's aan te duiden.
+- [ ] Gebruik oriëntatiepuntelementen om belangrijke inhoudsregio's aan te duiden.
 
-- [] Zorg voor een lineaire contentstroom.
+- [ ] Zorg voor een lineaire contentstroom.
 
-- [] Vermijd het gebruik van het autofocuskenmerk.
+- [ ] Vermijd het gebruik van het autofocuskenmerk.
 
-- [] Sta verlenging van sessietime-outs toe.
+- [ ] Sta verlenging van sessietime-outs toe.
 
-- [] Tooltips voor attributen verwijderen title.
+- [ ] Tooltips voor attributen verwijderen title.
 
 ### Toetsenbord
 
-- [] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
+- [ ] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
 
-- [] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
+- [ ] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
 
-- [] Verwijder onzichtbare focusseerbare elementen.
+- [ ] Verwijder onzichtbare focusseerbare elementen.
 
 ### Afbeeldingen
 
-- [] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
+- [ ] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
 
-- [] Zorg ervoor dat decoratieve afbeeldingen null alt(lege) attribuutwaarden gebruiken.
+- [ ] Zorg ervoor dat decoratieve afbeeldingen null alt(lege) attribuutwaarden gebruiken.
 
-- [] Bied een tekstalternatief voor complexe afbeeldingen zoals diagrammen, grafieken en kaarten.
+- [ ] Bied een tekstalternatief voor complexe afbeeldingen zoals diagrammen, grafieken en kaarten.
 
-- [] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
+- [ ] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
 
 ### Koppen
 
-- [] Gebruik kopelementen om inhoud te introduceren.
+- [ ] Gebruik kopelementen om inhoud te introduceren.
 
-- [] Gebruik slechts één h1element per pagina of weergave.
+- [ ] Gebruik slechts één h1element per pagina of weergave.
 
-- [] Kopelementen moeten in een logische volgorde worden geschreven.
+- [ ] Kopelementen moeten in een logische volgorde worden geschreven.
 
-- [] Sla kopniveaus niet over.
+- [ ] Sla kopniveaus niet over.
 
 ### Lijsten
 
-- [] Gebruik lijstelementen ( ol, ul, en dlelementen) voor lijstinhoud.
+- [ ] Gebruik lijstelementen ( ol, ul, en dlelementen) voor lijstinhoud.
 
 ### Controles
 
-- [] Gebruik het aelement voor links.
+- [ ] Gebruik het aelement voor links.
 
-- [] Zorg ervoor dat links herkenbaar zijn als links.
+- [ ] Zorg ervoor dat links herkenbaar zijn als links.
 
-- [] Zorg ervoor dat de controles statussen hebben :focus.
+- [ ] Zorg ervoor dat de controles statussen hebben :focus.
 
-- [] Gebruik het buttonelement voor knoppen.
+- [ ] Gebruik het buttonelement voor knoppen.
 
-- [] Zorg voor een skip-link en zorg ervoor dat deze zichtbaar is wanneer de focus ligt.
+- [ ] Zorg voor een skip-link en zorg ervoor dat deze zichtbaar is wanneer de focus ligt.
 
-- [] Identificeer links die in een nieuw tabblad of venster worden geopend.
+- [ ] Identificeer links die in een nieuw tabblad of venster worden geopend.
 
 ### Tafels
 
-- [] Gebruik het tableelement om tabelgegevens te beschrijven.
+- [ ] Gebruik het tableelement om tabelgegevens te beschrijven.
 
-- [] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
+- [ ] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
 
-- [] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
+- [ ] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
 
 ### Forms
 
-- [] Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.
+- [ ] Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.
 
-- [] Gebruik fieldseten legendelementen waar nodig.
+- [ ] Gebruik fieldseten legendelementen waar nodig.
 
-- [] Ingangen gebruiken autocompletewaar nodig.
+- [ ] Ingangen gebruiken autocompletewaar nodig.
 
-- [] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
+- [ ] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
 
-- [] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
+- [ ] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
 
-- [] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
+- [ ] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
 
 ### Media
 
-- [] Zorg ervoor dat media niet automatisch worden afgespeeld.
+- [ ] Zorg ervoor dat media niet automatisch worden afgespeeld.
 
-- [] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
+- [ ] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
 
-- [] Controleer of alle media kunnen worden gepauzeerd.
+- [ ] Controleer of alle media kunnen worden gepauzeerd.
 
 ### Video
 
-- [] Bevestig de aanwezigheid van bijschriften.
+- [ ] Bevestig de aanwezigheid van bijschriften.
 
-- [] Verwijder epileptische triggers.
+- [ ] Verwijder epileptische triggers.
 
 ### Audio
 
-- [] Bevestig dat transcripties beschikbaar zijn.
+- [ ] Bevestig dat transcripties beschikbaar zijn.
 
 ### Appearance
 
-- [] Controleer uw inhoud in gespecialiseerde browsermodi.
+- [ ] Controleer uw inhoud in gespecialiseerde browsermodi.
 
-- [] Vergroot de tekstgrootte naar 200%.
+- [ ] Vergroot de tekstgrootte naar 200%.
 
-- [] Controleer nogmaals of de inhoud goed op elkaar aansluit.
+- [ ] Controleer nogmaals of de inhoud goed op elkaar aansluit.
  
-- [] Zorg ervoor dat kleur niet de enige manier is waarop informatie wordt overgebracht.
+- [ ] Zorg ervoor dat kleur niet de enige manier is waarop informatie wordt overgebracht.
 
-- [] Zorg ervoor dat instructies niet alleen visueel of alleen audio zijn.
+- [ ] Zorg ervoor dat instructies niet alleen visueel of alleen audio zijn.
 
-- [] Gebruik een eenvoudige, duidelijke en consistente lay-out.
+- [ ] Gebruik een eenvoudige, duidelijke en consistente lay-out.
 
 ### Animation
 
-- [] Zorg ervoor dat animaties subtiel zijn en niet te veel flitsen.
+- [ ] Zorg ervoor dat animaties subtiel zijn en niet te veel flitsen.
 
-- [] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
+- [ ] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
 
-- [] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
+- [ ] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
 
 ### Color contrast
 
-- [] Controleer het contrast voor alle tekst van normaal formaat.
+- [ ] Controleer het contrast voor alle tekst van normaal formaat.
 
-- [] Controleer het contrast voor alle grote tekst.
+- [ ] Controleer het contrast voor alle grote tekst.
+ 
+- [ ] Controleer het contrast voor alle pictogrammen.
 
-- [] Controleer het contrast voor alle pictogrammen.
+- [ ] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
 
-- [] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
+- [ ] Controleer tekst die afbeeldingen of video overlapt.
 
-- [] Controleer tekst die afbeeldingen of video overlapt.
-
-- [] Controleer aangepaste ::selectionkleuren.
+- [ ] Controleer aangepaste ::selectionkleuren.
 
 ### Mobile and touch
 
-- [] Controleer of de site in elke richting kan worden gedraaid.
+- [ ] Controleer of de site in elke richting kan worden gedraaid.
 
-- [] Horizontaal scrollen verwijderen.
+- [ ] Horizontaal scrollen verwijderen.
 
-- [] Zorg ervoor dat knop- en linkpictogrammen gemakkelijk kunnen worden geactiveerd.
+- [ ] Zorg ervoor dat knop- en linkpictogrammen gemakkelijk kunnen worden geactiveerd.
 
-- [] Zorg voor voldoende ruimte tussen interactieve items om een ​​scrollgebied te creëren.
+- [ ] Zorg voor voldoende ruimte tussen interactieve items om een ​​scrollgebied te creëren.
