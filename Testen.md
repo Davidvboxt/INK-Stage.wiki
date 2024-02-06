@@ -12,3 +12,4 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 ## A11Y project testen
 
+- [ ] Small screen doet het
