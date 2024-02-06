@@ -2,11 +2,11 @@
 
 Om te beginnen met dit project moet ik eerst het project opzetten. Dit doe ik doormiddel van stappen.
 
-1. Repository forken
+### 1. Repository forken
 
 Door het project te forken naar mijn eigen repo heb ik nu de mogelijkheid om mijn wiki en projectboard op te zetten. Er is een repo van fdnd-agency die speciaal voor ons is gemaakt.
 
-2. Project opzetten volgens de dlc
+### 2. Project opzetten volgens de dlc
 
 Ook heb ik volgens de principes van Joost mijn wiki alvast opgezet. Hier komen de volgende onderwerpen aan bod:
 
@@ -18,9 +18,9 @@ Ook heb ik volgens de principes van Joost mijn wiki alvast opgezet. Hier komen d
 
 * Principes & conventies
 
-3. Project installeren
+### 3. Project installeren
 
 Door het project te forken heb ik ook het project kunnen clonen. Dit deed ik doormiddel van de github desktop. Ook heb ik mijn eigen test omgeving branch aangemaakt. Hier ga ik in werken tot ik zeker weet dat de applicatie goed is. Dan push ik het naar de release-candidate branch.
 
-4. Weekplanning maken 
+### 4. Weekplanning maken 
 
