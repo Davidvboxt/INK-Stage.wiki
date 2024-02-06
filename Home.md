@@ -1,1 +1,1 @@
-Welcome to the INK-Stage wiki!
+Analyseren: https://github.com/Davidvboxt/INK-Stage/wiki/Analyseren
