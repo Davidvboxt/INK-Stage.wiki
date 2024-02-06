@@ -66,5 +66,12 @@ De headline in de promise page is ook nog niet responsive.
 
 <img width="424" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/7772aa59-2987-40a9-9f7b-61be9ccfe57b">
 
+6. Become sponsor header
+
+De header van de Become sponsor pagina is niet responsive. De header ligt te veel naar boven vergeleken de header in de andere pagina's. De headline wordt te veel naar links geschoven zodra je het beeld kleiner maakt. En de button die onder de sub-header zit is niet responsive en is ook niet functioneel.
+
+<img width="483" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/a46bd424-2be8-4239-b347-5e89f9e9a42a">
+
+
 
 
