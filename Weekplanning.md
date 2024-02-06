@@ -10,6 +10,9 @@
 
 ### Dinsdag
 
+* INK website analyseren op bugs
+* INK website analyseren of het responsive is
+* Analyseer face documenteren
 
 ### Woensdag 
 
