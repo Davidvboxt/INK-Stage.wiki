@@ -35,6 +35,10 @@ Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&it
 ### Donderdag
 >8-2
 
+* Carousel component bouwen op de homepage 
+
+Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52231368
+
 ### Vrijdag
 >9-2
 
