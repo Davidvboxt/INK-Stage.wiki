@@ -41,6 +41,13 @@ Link issue: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&it
 
 ### Vrijdag
 >9-2
+* Achieving overview responsive maken
+
+Link: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52367812
+
+* About us headline responsive maken
+
+Link: https://github.com/users/Davidvboxt/projects/6/views/1?pane=issue&itemId=52367878
 
 ## Week 2
 
