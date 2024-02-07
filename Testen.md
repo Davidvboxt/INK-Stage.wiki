@@ -14,39 +14,39 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 ### Inhoud
 
-- [ ] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
+- [x] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
 
-- [ ] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.
+**- [ ] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.**
 
-- [ ] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
+- [x] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
 
 ### Globale code
 
-- [ ] Valideer uw HTML.
+- [x] Valideer uw HTML.
 
-- [ ] Gebruik een langattribuut voor het htmlelement.
+**- [ ] Gebruik een langattribuut voor het htmlelement.**
 
-- [ ] Geef een unieke waarde op titlevoor elke pagina of weergave.
+- [x] Geef een unieke waarde op titlevoor elke pagina of weergave.
 
-- [ ] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
+- [x] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
 
-- [ ] Gebruik oriëntatiepuntelementen om belangrijke inhoudsregio's aan te duiden.
+- [x] Gebruik oriëntatiepuntelementen om belangrijke inhoudsregio's aan te duiden.
 
-- [ ] Zorg voor een lineaire contentstroom.
+- [x] Zorg voor een lineaire contentstroom.
 
-- [ ] Vermijd het gebruik van het autofocuskenmerk.
+- [x] Vermijd het gebruik van het autofocuskenmerk.
 
-- [ ] Sta verlenging van sessietime-outs toe.
+- [x] Sta verlenging van sessietime-outs toe.
 
-- [ ] Tooltips voor attributen verwijderen title.
+- [x] Tooltips voor attributen verwijderen title.
 
 ### Toetsenbord
 
-- [ ] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
+- [x] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
 
-- [ ] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
+- [x] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
 
-- [ ] Verwijder onzichtbare focusseerbare elementen.
+**- [ ] Verwijder onzichtbare focusseerbare elementen.**
 
 ### Afbeeldingen
 
@@ -108,13 +108,13 @@ Ze maken bij hun inputs geen gebruik van labels maar paragraven.
 
 - [ ] Gebruik fieldseten legendelementen waar nodig.
 
-Ze maken geen gebruik van fieldset en legend
+Ze maken geen gebruik van fieldset en legend.
 
 - [ ] Ingangen gebruiken autocompletewaar nodig.
 
 - [ ] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
 
-Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien
+Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien.
 
 - [ ] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
 
@@ -122,11 +122,17 @@ Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfoute
 
 ### Media
 
-- [ ] Zorg ervoor dat media niet automatisch worden afgespeeld.
+**- [ ] Zorg ervoor dat media niet automatisch worden afgespeeld.**
+
+De website bevat een filmpje die automatisch afspeelt. Dit kan blijkbaar afleidend en storend te zijn, vooral bij bepaalde soorten cognitieve beperkingen, zoals ADHD. 
+
+Om dit op te lossen kan ik een play en pauze button maken. 
 
 - [ ] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
 
 - [ ] Controleer of alle media kunnen worden gepauzeerd.
+
+Ik moet een pauze button maken die je kan activeren met de space button.
 
 ### Video
 
