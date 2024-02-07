@@ -1,5 +1,4 @@
-<code style="background-color : red">Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility.</code>
-$${\color{red}Red}$$
+$${\color{red}Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility.}$$
 
 ## Lighthouse test
 
