@@ -146,27 +146,27 @@ Ik moet een pauze button maken die je kan activeren met de space button.
 
 ### Appearance
 
-- [ ] Controleer uw inhoud in gespecialiseerde browsermodi.
+- [x] Controleer uw inhoud in gespecialiseerde browsermodi.
 
 - [ ] **Vergroot de tekstgrootte naar 200%.**
 
 De tekst lapt over naar elkaar zodra je het scherm vergroot naar 200%
 
-- [ ] Controleer nogmaals of de inhoud goed op elkaar aansluit.
+- [x] Controleer nogmaals of de inhoud goed op elkaar aansluit.
  
-- [ ] Zorg ervoor dat kleur niet de enige manier is waarop informatie wordt overgebracht.
+- [x] Zorg ervoor dat kleur niet de enige manier is waarop informatie wordt overgebracht.
 
-- [ ] Zorg ervoor dat instructies niet alleen visueel of alleen audio zijn.
+- [x] Zorg ervoor dat instructies niet alleen visueel of alleen audio zijn.
 
-- [ ] Gebruik een eenvoudige, duidelijke en consistente lay-out.
+- [x] Gebruik een eenvoudige, duidelijke en consistente lay-out.
 
 ### Animation
 
-- [ ] Zorg ervoor dat animaties subtiel zijn en niet te veel flitsen.
+- [x] Zorg ervoor dat animaties subtiel zijn en niet te veel flitsen.
 
-- [ ] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
+- [x] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
 
-- [ ] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
+- [x] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
 
 ### Color contrast
 
