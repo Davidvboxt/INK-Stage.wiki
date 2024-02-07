@@ -4,6 +4,8 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 <img width="858" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/15a6146d-bdcf-4002-a031-ee2f12d335e8">
 
+<img width="633" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/765fe106-ccbd-4348-9246-3bf7f1cb0a35">
+
 ## Lighthouse test
 
 <img width="617" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/35de4305-3574-4b57-9b95-cd5987f6c2f4">
