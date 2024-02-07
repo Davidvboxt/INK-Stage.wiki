@@ -1,3 +1,8 @@
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
+
 Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility.
 
 ## Lighthouse test
