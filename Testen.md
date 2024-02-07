@@ -94,6 +94,8 @@ Er worden buttons in de become sponsor page gebruikt voor links
 
 - [ ] Gebruik het tableelement om tabelgegevens te beschrijven.
 
+In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt hiervoor geen table toegepast.
+
 - [ ] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
 
 - [ ] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
