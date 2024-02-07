@@ -1,5 +1,9 @@
 Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility
 
+## Kleuren contrast
+
+<img width="858" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/15a6146d-bdcf-4002-a031-ee2f12d335e8">
+
 ## Lighthouse test
 
 <img width="617" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/35de4305-3574-4b57-9b95-cd5987f6c2f4">
