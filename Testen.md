@@ -104,11 +104,17 @@ In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt
 
 - [ ] Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.
 
+Ze maken bij hun inputs geen gebruik van labels maar paragraven.
+
 - [ ] Gebruik fieldseten legendelementen waar nodig.
+
+Ze maken geen gebruik van fieldset en legend
 
 - [ ] Ingangen gebruiken autocompletewaar nodig.
 
 - [ ] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
+
+Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien
 
 - [ ] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
 
