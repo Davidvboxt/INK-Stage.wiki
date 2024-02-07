@@ -78,6 +78,8 @@ In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
 
 - [ ] Gebruik het aelement voor links.
 
+Er worden buttons in de become sponsor page gebruikt voor links
+
 - [ ] Zorg ervoor dat links herkenbaar zijn als links.
 
 - [ ] Zorg ervoor dat de controles statussen hebben :focus.
