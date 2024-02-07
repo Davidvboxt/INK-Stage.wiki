@@ -1,4 +1,4 @@
-<span style="background:#00FF00">Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility.<span>
+<span style="background:#00FF00">Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility.</span>
 
 ## Lighthouse test
 
