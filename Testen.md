@@ -64,6 +64,8 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [ ] Gebruik slechts één h1element per pagina of weergave.
 
+In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
+
 - [ ] Kopelementen moeten in een logische volgorde worden geschreven.
 
 - [ ] Sla kopniveaus niet over.
