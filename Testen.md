@@ -16,7 +16,7 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
 
-**- [ ] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.**
+- [ ] **Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.**
 
 - [x] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
 
@@ -24,7 +24,7 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Valideer uw HTML.
 
-**- [ ] Gebruik een langattribuut voor het htmlelement.**
+- [ ] **Gebruik een langattribuut voor het htmlelement.**
 
 - [x] Geef een unieke waarde op titlevoor elke pagina of weergave.
 
@@ -46,109 +46,111 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
 
-**- [ ] Verwijder onzichtbare focusseerbare elementen.**
+- [ ] **Verwijder onzichtbare focusseerbare elementen.**
 
 ### Afbeeldingen
 
-- [ ] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
+- [x] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
 
-- [ ] Zorg ervoor dat decoratieve afbeeldingen null alt(lege) attribuutwaarden gebruiken.
+- [x] Zorg ervoor dat decoratieve afbeeldingen null alt(lege) attribuutwaarden gebruiken.
 
-- [ ] Bied een tekstalternatief voor complexe afbeeldingen zoals diagrammen, grafieken en kaarten.
+- [x] Bied een tekstalternatief voor complexe afbeeldingen zoals diagrammen, grafieken en kaarten.
 
-- [ ] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
+- [x] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
 
 ### Koppen
 
-- [ ] Gebruik kopelementen om inhoud te introduceren.
+- [x] Gebruik kopelementen om inhoud te introduceren.
 
-- [ ] Gebruik slechts één h1element per pagina of weergave.
+- [ ] **Gebruik slechts één h1element per pagina of weergave.**
 
 In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
 
-- [ ] Kopelementen moeten in een logische volgorde worden geschreven.
+- [x] Kopelementen moeten in een logische volgorde worden geschreven.
 
-- [ ] Sla kopniveaus niet over.
+- [x] Sla kopniveaus niet over.
 
 ### Lijsten
 
-- [ ] Gebruik lijstelementen ( ol, ul, en dlelementen) voor lijstinhoud.
+- [x] Gebruik lijstelementen ( ol, ul, en dlelementen) voor lijstinhoud.
 
 ### Controles
 
-- [ ] Gebruik het aelement voor links.
+- [ ] **Gebruik het aelement voor links.**
 
 Er worden buttons in de become sponsor page gebruikt voor links
 
-- [ ] Zorg ervoor dat links herkenbaar zijn als links.
+- [x] Zorg ervoor dat links herkenbaar zijn als links.
 
-- [ ] Zorg ervoor dat de controles statussen hebben :focus.
+- [x] Zorg ervoor dat de controles statussen hebben :focus.
 
-- [ ] Gebruik het buttonelement voor knoppen.
+- [x] Gebruik het buttonelement voor knoppen.
 
-- [ ] Zorg voor een skip-link en zorg ervoor dat deze zichtbaar is wanneer de focus ligt.
+- [x] Zorg voor een skip-link en zorg ervoor dat deze zichtbaar is wanneer de focus ligt.
 
-- [ ] Identificeer links die in een nieuw tabblad of venster worden geopend.
+- [x] Identificeer links die in een nieuw tabblad of venster worden geopend.
 
 ### Tafels
 
-- [ ] Gebruik het tableelement om tabelgegevens te beschrijven.
+- [x] Gebruik het tableelement om tabelgegevens te beschrijven.
 
 In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt hiervoor geen table toegepast.
 
-- [ ] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
+- [x] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
 
-- [ ] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
+- [x] Gebruik het captionelement om een ​​titel voor de tabel op te geven.
 
 ### Forms
 
-- [ ] Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.
+- [ ] **Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.**
 
 Ze maken bij hun inputs geen gebruik van labels maar paragraven.
 
-- [ ] Gebruik fieldseten legendelementen waar nodig.
+- [ ] **Gebruik fieldseten legendelementen waar nodig.**
 
 Ze maken geen gebruik van fieldset en legend.
 
-- [ ] Ingangen gebruiken autocompletewaar nodig.
+- [x] Ingangen gebruiken autocompletewaar nodig.
 
-- [ ] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
+- [ ] **Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.**
 
 Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien.
 
-- [ ] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
+- [ ] **Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.**
 
-- [ ] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
+- [ ] **Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.**
 
 ### Media
 
-**- [ ] Zorg ervoor dat media niet automatisch worden afgespeeld.**
+- [ ] **Zorg ervoor dat media niet automatisch worden afgespeeld.**
 
 De website bevat een filmpje die automatisch afspeelt. Dit kan blijkbaar afleidend en storend te zijn, vooral bij bepaalde soorten cognitieve beperkingen, zoals ADHD. 
 
 Om dit op te lossen kan ik een play en pauze button maken. 
 
-- [ ] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
+- [x] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
 
-- [ ] Controleer of alle media kunnen worden gepauzeerd.
+- [ ] **Controleer of alle media kunnen worden gepauzeerd.**
 
 Ik moet een pauze button maken die je kan activeren met de space button.
 
 ### Video
 
-- [ ] Bevestig de aanwezigheid van bijschriften.
+- [x] Bevestig de aanwezigheid van bijschriften.
 
-- [ ] Verwijder epileptische triggers.
+- [x] Verwijder epileptische triggers.
 
 ### Audio
 
-- [ ] Bevestig dat transcripties beschikbaar zijn.
+- [x] Bevestig dat transcripties beschikbaar zijn.
 
 ### Appearance
 
 - [ ] Controleer uw inhoud in gespecialiseerde browsermodi.
 
-- [ ] Vergroot de tekstgrootte naar 200%.
+- [ ] **Vergroot de tekstgrootte naar 200%.**
+
+De tekst lapt over naar elkaar zodra je het scherm vergroot naar 200%
 
 - [ ] Controleer nogmaals of de inhoud goed op elkaar aansluit.
  
