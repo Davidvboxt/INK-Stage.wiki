@@ -1,5 +1,5 @@
 Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op preformance en Accessibility
-`<span style="color: red">red</span`
+
 ## Lighthouse test
 
 <img width="617" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/35de4305-3574-4b57-9b95-cd5987f6c2f4">
@@ -64,7 +64,7 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [ ] **Gebruik slechts één h1element per pagina of weergave.**
 
-In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
+`In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.`
 
 - [x] Kopelementen moeten in een logische volgorde worden geschreven.
 
@@ -78,7 +78,7 @@ In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
 
 - [ ] **Gebruik het aelement voor links.**
 
-Er worden buttons in de become sponsor page gebruikt voor links
+`Er worden buttons in de become sponsor page gebruikt voor links`
 
 - [x] Zorg ervoor dat links herkenbaar zijn als links.
 
@@ -94,7 +94,7 @@ Er worden buttons in de become sponsor page gebruikt voor links
 
 - [x] Gebruik het tableelement om tabelgegevens te beschrijven.
 
-In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt hiervoor geen table toegepast.
+`In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt hiervoor geen table toegepast.`
 
 - [x] Gebruik het thelement voor tabelkoppen (met de juiste scopeattributen).
 
@@ -104,17 +104,17 @@ In de about us page wordt er gebruikt gemaakt van rijen en kolommen alleen wordt
 
 - [ ] **Alle invoer in een formulier is gekoppeld aan een overeenkomstig labelelement.**
 
-Ze maken bij hun inputs geen gebruik van labels maar paragraven.
+`Ze maken bij hun inputs geen gebruik van labels maar paragraven.`
 
 - [ ] **Gebruik fieldseten legendelementen waar nodig.**
 
-Ze maken geen gebruik van fieldset en legend.
+`Ze maken geen gebruik van fieldset en legend.`
 
 - [x] Ingangen gebruiken autocompletewaar nodig.
 
 - [ ] **Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.**
 
-Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien.
+`Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfouten te zien.`
 
 - [ ] **Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.**
 
@@ -124,15 +124,15 @@ Als ik een input niet invul en op submit klikt komt er geen formulierinvoerfoute
 
 - [ ] **Zorg ervoor dat media niet automatisch worden afgespeeld.**
 
-De website bevat een filmpje die automatisch afspeelt. Dit kan blijkbaar afleidend en storend te zijn, vooral bij bepaalde soorten cognitieve beperkingen, zoals ADHD. 
+`De website bevat een filmpje die automatisch afspeelt. Dit kan blijkbaar afleidend en storend te zijn, vooral bij bepaalde soorten cognitieve beperkingen, zoals ADHD. 
 
-Om dit op te lossen kan ik een play en pauze button maken. 
+Om dit op te lossen kan ik een play en pauze button maken. `
 
 - [x] Zorg ervoor dat mediabedieningen de juiste opmaak gebruiken.
 
 - [ ] **Controleer of alle media kunnen worden gepauzeerd.**
 
-Ik moet een pauze button maken die je kan activeren met de space button.
+`Ik moet een pauze button maken die je kan activeren met de space button.`
 
 ### Video
 
@@ -150,7 +150,7 @@ Ik moet een pauze button maken die je kan activeren met de space button.
 
 - [ ] **Vergroot de tekstgrootte naar 200%.**
 
-De tekst lapt over naar elkaar zodra je het scherm vergroot naar 200%
+`De tekst lapt over naar elkaar zodra je het scherm vergroot naar 200%`
 
 - [x] Controleer nogmaals of de inhoud goed op elkaar aansluit.
  
