@@ -1,5 +1,4 @@
 ```diff
-+ this will be highlighted in green
 - this will be highlighted in red
 ```
 
@@ -67,9 +66,11 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Gebruik kopelementen om inhoud te introduceren.
 
-- [ ] **Gebruik slechts één h1element per pagina of weergave.**
+```diff
+- - [ ] **Gebruik slechts één h1element per pagina of weergave.**
 
 In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
+```
 
 - [x] Kopelementen moeten in een logische volgorde worden geschreven.
 
