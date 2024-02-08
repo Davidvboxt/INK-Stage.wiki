@@ -2,11 +2,11 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 ## Kleuren contrast
 
-<img width="858" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/15a6146d-bdcf-4002-a031-ee2f12d335e8">
+1. <img width="858" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/15a6146d-bdcf-4002-a031-ee2f12d335e8">
 
 De kleur contrast is hier niet goed en voldoet niet aan de eisen. Ik heb hierdoor de tekst kleur veranderd van wit naar zwart. 
 
-<img width="633" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/765fe106-ccbd-4348-9246-3bf7f1cb0a35">
+2. <img width="633" alt="image" src="https://github.com/Davidvboxt/INK-Stage/assets/112856021/765fe106-ccbd-4348-9246-3bf7f1cb0a35">
 
 De kleur contrast is hier niet goed en voldoet niet aan de eisen. Ik heb hierdoor de tekst kleur veranderd van wit naar zwart. 
 
