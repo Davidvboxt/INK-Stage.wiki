@@ -122,6 +122,8 @@ Ze maken bij hun inputs geen gebruik van labels maar paragraven.
 
 Ze maken geen gebruik van fieldset en legend.
 
+Bevat uw formulier meerdere secties met gerelateerde invoer? Gebruik dit fieldsetom ze te groeperen en legendom een ​​label te geven voor waar deze sectie voor is.
+
 - [x] Ingangen gebruiken autocompletewaar nodig.
 
 - [ ] **Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.**
