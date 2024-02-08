@@ -32,6 +32,8 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [ ] **Gebruik een langattribuut voor het htmlelement.**
 
+Dit helpt ondersteunende technologie, zoals schermlezers, om inhoud correct uit te spreken
+
 - [x] Geef een unieke waarde op titlevoor elke pagina of weergave.
 
 - [x] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
@@ -69,6 +71,8 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 - [x] Gebruik kopelementen om inhoud te introduceren.
 
 - [ ] **Gebruik slechts één h1element per pagina of weergave.**
+
+Het h1element moet worden gebruikt om het hogere doel van de pagina of weergave te communiceren. Gebruik het element niet h1voor een kop die niet verandert tussen pagina's of weergaven (bijvoorbeeld de naam van de site).
 
 In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
 
