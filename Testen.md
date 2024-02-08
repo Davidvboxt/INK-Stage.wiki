@@ -184,24 +184,30 @@ De tekst lapt over naar elkaar zodra je het scherm vergroot naar 200%
 
 ### Color contrast
 
-- [ ] Controleer het contrast voor alle tekst van normaal formaat.
+- [ ] **Controleer het contrast voor alle tekst van normaal formaat.**
 
-- [ ] Controleer het contrast voor alle grote tekst.
+Link documentatie: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#kleuren-contrast
+
+- [ ] **Controleer het contrast voor alle grote tekst.**
  
-- [ ] Controleer het contrast voor alle pictogrammen.
+Link documentatie: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#kleuren-contrast
 
-- [ ] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
+- [ ] **Controleer het contrast voor alle pictogrammen.**
 
-- [ ] Controleer tekst die afbeeldingen of video overlapt.
+Link documentatie: https://github.com/Davidvboxt/INK-Stage/wiki/Testen#kleuren-contrast
 
-- [ ] Controleer aangepaste ::selectionkleuren.
+- [x] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
+
+- [x] Controleer tekst die afbeeldingen of video overlapt.
+
+- [x] Controleer aangepaste ::selectionkleuren.
 
 ### Mobile and touch
 
-- [ ] Controleer of de site in elke richting kan worden gedraaid.
+- [x] Controleer of de site in elke richting kan worden gedraaid.
 
-- [ ] Horizontaal scrollen verwijderen.
+- [x] Horizontaal scrollen verwijderen.
 
-- [ ] Zorg ervoor dat knop- en linkpictogrammen gemakkelijk kunnen worden geactiveerd.
+- [x] Zorg ervoor dat knop- en linkpictogrammen gemakkelijk kunnen worden geactiveerd.
 
-- [ ] Zorg voor voldoende ruimte tussen interactieve items om een ​​scrollgebied te creëren.
+- [x] Zorg voor voldoende ruimte tussen interactieve items om een ​​scrollgebied te creëren.
