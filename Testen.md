@@ -70,7 +70,7 @@ Dit helpt ondersteunende technologie, zoals schermlezers, om inhoud correct uit 
 
 - [x] Gebruik kopelementen om inhoud te introduceren.
 
-- [ ] **Gebruik slechts één h1element per pagina of weergave.**
+- [ ] **Gebruik slechts één h1 element per pagina of weergave.**
 
 Het h1element moet worden gebruikt om het hogere doel van de pagina of weergave te communiceren. Gebruik het element niet h1voor een kop die niet verandert tussen pagina's of weergaven (bijvoorbeeld de naam van de site).
 
@@ -86,9 +86,11 @@ In de about us page wordt er gebruikt gemaakt van meerdere h1 elementen.
 
 ### Controles
 
-- [ ] **Gebruik het aelement voor links.**
+- [ ] **Gebruik het a element voor links.**
 
 Er worden buttons in de become sponsor page gebruikt voor links
+
+Links moeten altijd een attribuut hebben href, zelfs als ze worden gebruikt in Single Page Applications ( SPA 's). Zonder hrefattribuut wordt de link niet goed blootgesteld aan ondersteunende technologie. Een voorbeeld hiervan is een link die een onclickgebeurtenis gebruikt in plaats van een hrefattribuut.
 
 - [x] Zorg ervoor dat links herkenbaar zijn als links.
 
