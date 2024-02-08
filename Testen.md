@@ -22,7 +22,7 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
 
-- [ ] **Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.**
+- [x] **Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.**
 
 - [x] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
 
@@ -52,7 +52,7 @@ Om te kijken welke taken ik op mezelf kan leggen ging ik de website testen op pr
 
 - [x] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
 
-- [ ] **Verwijder onzichtbare focusseerbare elementen.**
+- [x] **Verwijder onzichtbare focusseerbare elementen.**
 
 ### Afbeeldingen
 
