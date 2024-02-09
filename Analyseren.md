@@ -12,6 +12,8 @@ Ook heb ik volgens de principes van Joost mijn wiki alvast opgezet. Hier komen d
 
 * Analyseren
 
+* Ontwerpen
+
 * Testen
 
 * Weekplanning
