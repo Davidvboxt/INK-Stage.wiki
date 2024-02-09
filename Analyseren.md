@@ -10,11 +10,11 @@ Door het project te forken naar mijn eigen repo heb ik nu de mogelijkheid om mij
 
 Ook heb ik volgens de principes van Joost mijn wiki alvast opgezet. Hier komen de volgende onderwerpen aan bod:
 
-* Doelen
+* Analyseren
 
-* Core functionaliteit
+* Testen
 
-* Taken & prio's
+* Weekplanning
 
 * Principes & conventies
 
